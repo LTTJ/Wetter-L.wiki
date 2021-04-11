@@ -1,0 +1,5 @@
+Zur 3D-Modellierung haben wir [Autodesk Inventor](https://www.autodesk.de/products/inventor/overview?term=1-YEAR) verwendet. Die DXF Dateien für den [Lasercutter](https://www.makeblock.com/laserbox-2) konnten wir direkt aus Inventor bekommen. Allerdings gab es Probleme mit den Kurven, daher haben wir in der Software Laserbox ein Projekt erstellt und das zum Ausschneiden verschickt. Damit konnten wir das Problem lösen.
+
+Den ESP8266 kann mit Arduino programmiert werden, daher haben wir die [Arduino IDE](https://www.arduino.cc/en/software#experimental-software) verwendet, welche den ESP unterstützt, wenn man die entsprechenden Bibliotheken einbindet.
+
+Die Wetterdaten konnten wir von der OpenWeather API abrufen. Dazu mussten wir uns einen Account erstellen, welcher uns Zugang zu einem API Key ermöglicht. Die Implementierung dessen kann im nächsten Kapitel nachgelesen werden.
