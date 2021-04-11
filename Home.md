@@ -1,0 +1,1 @@
+Willkommen in der Wiki zum Wintersemester-Projekt "WetterWiz" des Moduls Soft Skills und technische Kompetenzen der Universität Oldenburg. Diese Wiki umfasst die Berichte unserer Gruppe von der ersten Idee bis zum fertigen Produkt.
