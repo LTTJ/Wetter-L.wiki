@@ -27,6 +27,7 @@ Aktuell kann das Gadget 7 verschiedene Wetterbegebenheiten unterscheiden:
 5. Schnee
 6. Niesel
 7. “Atmosphere”
+
 Neben der Darsellung des Wetters wird auch grob die Temperatur dargestellt. Diese lässt sich an der vordersten Scheibe entnehmen. Erleuchtet die vorderste Scheibe bläulich, so liegt die Temperatur unter 10°C, liegt sie zwischen 10°C und 20°C, so erscheint sie in einem orangen Ton. Temperaturen über 20°C werden durch rote Farbe gekennzeichnet.
 
 Sollte ein Fehler auftreten, werden alle Scheiben rot beleuchtet.
